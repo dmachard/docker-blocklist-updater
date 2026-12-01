@@ -1,4 +1,4 @@
-FROM python:3.14-alpine
+FROM python:3.15-alpine
 
 LABEL name="Python Blocklist Updater" \
       description="Python Blocklist Updater" \
