@@ -1,2 +1,2 @@
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 blocklist_aggregator==1.8.0
